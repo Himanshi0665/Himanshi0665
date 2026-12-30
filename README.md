@@ -1,6 +1,6 @@
 # Hi, I'm Himanshi Sharma 👋
 
-Aspiring Agentic AI Developer | Final-year Mathematics & Computing at Delhi Technological University (DTU)
+**Aspiring Agentic AI Developer | Final-year Mathematics & Computing at Delhi Technological University (DTU)**
 
 I build AI agents and RAG applications that people can check and trust. In my projects, findings come with evidence, results are measured, and a human makes the final decision.
 
