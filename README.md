@@ -28,10 +28,10 @@ A RAG app that checks contract clauses against company policies.
 
 ## 🛠️ Tech stack
 
-**AI:** LangGraph, MCP, RAG, pgvector, Gemini, Groq
-**Languages:** Python, TypeScript, JavaScript, SQL
-**Web:** Next.js, React, Node.js, Express, Tailwind CSS
-**Data and tools:** PostgreSQL, Prisma, Supabase, Git, GitHub Actions, pytest
+- **AI:** LangGraph, MCP, RAG, pgvector, Gemini, Groq
+- **Languages:** Python, TypeScript, JavaScript, SQL
+- **Web:** Next.js, React, Node.js, Express, Tailwind CSS
+- **Data and tools:** PostgreSQL, Prisma, Supabase, Git, GitHub Actions, pytest
 
 ## 📫 Let's connect
 
